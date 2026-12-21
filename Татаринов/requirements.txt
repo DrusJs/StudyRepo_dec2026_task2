@@ -1,0 +1,11 @@
+# Local CPU environment, Python 3.11–3.12
+--no-binary=llama-cpp-python
+llama-cpp-python==0.3.19
+sentence-transformers>=2.2.0
+chromadb>=0.4.22
+huggingface-hub>=0.24.0
+pypdf>=3.17.0
+python-docx>=1.1.0
+tqdm>=4.65.0
+pandas>=2.0.0
+numpy>=1.24.0
